@@ -71,6 +71,7 @@ left drag | drag | drag start:
     user.mouse_drag(0)
     # close the mouse grid
     user.grid_close()
+    user.tts("Drag ing")
 right drag | righty drag:
     # close zoom if open
     tracking.zoom_cancel()
